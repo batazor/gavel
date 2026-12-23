@@ -32,7 +32,7 @@
   "homepage": "https://github.com/batazor/gavel#readme",
   "devDependencies": {
     "likec4": "^1.60.0",
-    "wgc": "^0.133.0"
+    "wgc": "^0.133.13"
   },
   "private": true
 }
